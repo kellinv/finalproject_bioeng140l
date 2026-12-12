@@ -1,0 +1,9 @@
+design_id,citation,verification,notes
+Chowdhury2019_eSLC_CD47nb,"Chowdhury et al., 2019",Full text reviewed,eSLC on plasmid; therapeutic nanobody on a separate plasmid. Do not infer named production strain from cloning host.
+Gurbatri2020_SLIC,"Gurbatri et al., 2020",Full text reviewed,SLIC integrated at phi80 site; payload plasmid(s) stabilized with Axe/Txe.
+Gurbatri2024_SLIC3,"Gurbatri et al., 2024",Full text reviewed,Count engineered therapeutic SLIC design once; do not count the unengineered EcN clinical colonization study as human efficacy for the engineered payload.
+Lim2020_Noxa_enT3SS,"Lim et al., 2020",Full text reviewed,enT3SS derived from Salmonella SPI-1; MTD constitutively expressed; IPTG/AHL activate secretion machinery.
+Chiang2021_EcNe_HlyE,"Chiang & Huang, 2021",Full text reviewed,araBAD/araFGH/ptsG deletions; constitutive araE; PBAD-T7 polymerase integration; plasmid-borne hlyE. No engineered secretion route reported.
+Leventhal2020_SYNB1891,"Leventhal et al., 2020; Luke et al., 2023",Full text and clinical report reviewed,Final clinical candidate uses chromosomal PfnrS-dacA and ΔdapA ΔthyA; early prototype used Ptet/aTc.
+Canale2021_Arginine_EcN,"Canale et al., 2021",Full text reviewed,ΔargR plus chromosomal PfnrS-argAfbr insertion; metabolic conversion of tumor-associated ammonia.
+Yang2024_DR18_display,"Yang et al., 2024",Full text reviewed,Plasmid-borne cytokine-scaffold fusions; optimized OmpA-mDR18 construct uses rhamnose-responsive PrhaBAD.

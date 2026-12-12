@@ -1,0 +1,11 @@
+feature,present,determinable,fraction_present
+quorum_sensing,3,8,0.375
+hypoxia_sensing,2,8,0.25
+glucose_sensing,0,1,0.0
+external_inducer,3,8,0.375
+lysis_release,3,7,0.42857142857142855
+secretion,1,7,0.14285714285714285
+surface_display,1,8,0.125
+metabolic_rewiring,2,8,0.25
+auxotrophy_or_toxin_antitoxin,1,1,1.0
+genomic_integration,5,8,0.625
